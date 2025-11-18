@@ -1,4 +1,4 @@
-## AI Job Recommender (No Node.js / No Flask)
+## AI Job Recommender 
 
 This project pairs a static HTML/CSS/JS frontend with a pure-stdlib Python backend that stores curated AI job openings in SQLite and serves personalized matches.
 
